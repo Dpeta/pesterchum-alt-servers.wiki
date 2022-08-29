@@ -2,6 +2,8 @@
 
 NickServ can be found under the 'help' tab of the client and allows you to make an account and register your handles. Registering a handle gives you exclusive rights to the handle and allows you to register memos.
 
+To get a full list of nickServ's commands, message ``help`` to nickServ.
+
 ![nickyserv](https://user-images.githubusercontent.com/69427753/187281889-00138147-6546-45ad-a4ba-65556725fe53.png)
 
 ## Registering a handle
