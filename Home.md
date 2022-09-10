@@ -1,4 +1,4 @@
-This wiki contains a series of guides on some of the not straightforward features of Pesterchum 🐈![oper emoji](https://pesterchum.online/img/op.png)🐈
+🐈![oper emoji](https://pesterchum.online/img/op.png)🐈
 * [Handle registration and ownership (nickServ)](https://github.com/Dpeta/pesterchum-alt-servers/wiki/Handle-registration-and-ownership)
     * [Handle registration with nickServ](https://github.com/Dpeta/pesterchum-alt-servers/wiki/Handle-registration-and-ownership#handle-registration-with-nickserv) 
     * [Registering a handle](https://github.com/Dpeta/pesterchum-alt-servers/wiki/Handle-registration-and-ownership#registering-a-handle)
