@@ -14,3 +14,4 @@
     * [Permanently banning users](https://github.com/Dpeta/pesterchum-alt-servers/wiki/Memo-registration-and-ownership#permanently-banning-users)
     * [Modes and mode locks](https://github.com/Dpeta/pesterchum-alt-servers/wiki/Memo-registration-and-ownership#modes-and-mode-locks)
     * [Access](https://github.com/Dpeta/pesterchum-alt-servers/wiki/Memo-registration-and-ownership#access)
+ * [Bridging Discord and Pesterchum (with Matterbridge)](https://github.com/Dpeta/pesterchum-alt-servers/wiki/Bridging-Discord-and-Pesterchum-(with-Matterbridge))
